@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Orelega One", serif;
+  --font-body: "Inter", sans-serif;
+  
+  --color-lavender: #D4D4FF;
+  --color-lavender-dark: #A3A3F0;
+  --color-off-black: #111111;
+  
+  --shadow-sticker: 4px 4px 0px 0px #111111;
+  --shadow-sticker-hover: 2px 2px 0px 0px #111111;
+}
